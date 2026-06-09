@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.227853Z",
+  "symbol": "NASDAQ:INTC",
+  "timeframe": "1D",
+  "close": 25.43000030517578,
+  "atr_bb_upper": 22.669023302635964,
+  "atr_bb_lower": 21.161090055042457,
+  "atr_bb_basis": 21.91505667883921,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "INTC",
+    "exchange": "NASDAQ",
+    "name": "Intel Corp"
+  }
+}

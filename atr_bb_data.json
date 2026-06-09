@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-08-24T13:10:44.730733",
+  "total_tickers": 48,
+  "successful_tickers": 48,
+  "failed_tickers": 0,
+  "success_rate": 100.0,
+  "analysis_types": [
+    "ATR-BB",
+    "OBV Divergence"
+  ],
+  "timeframes": [
+    "Daily",
+    "Weekly"
+  ]
+}

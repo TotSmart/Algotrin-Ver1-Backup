@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.691121Z",
+  "symbol": "NASDAQ:NVDA",
+  "timeframe": "1D",
+  "close": 177.72970581054688,
+  "atr_bb_upper": 164.469070172268,
+  "atr_bb_lower": 159.81701119051036,
+  "atr_bb_basis": 162.14304068138918,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "NVDA",
+    "exchange": "NASDAQ",
+    "name": "NVIDIA Corp"
+  }
+}

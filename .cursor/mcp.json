@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "google-sheets": {
+      "command": "/Users/saurabharya/.local/bin/uvx",
+      "args": ["mcp-google-sheets@latest"],
+      "env": {
+        "SERVICE_ACCOUNT_PATH": "/Users/saurabharya/Downloads/expanded-idiom-469415-v5-ca9f3a648331.json"
+      }
+    },
+    "tradingview-mcp": {
+      "command": "uv",
+      "args": [
+        "tool",
+        "run",
+        "--from",
+        "git+https://github.com/atilaahmettaner/tradingview-mcp.git",
+        "tradingview-mcp"
+      ]
+    },
+    "pinescript-server": {
+      "command": "node",
+      "args": ["/Users/saurabharya/mcp-test/pinescript-mcp-server/dist/index.js"],
+      "env": {
+        "NODE_OPTIONS": "--enable-source-maps",
+        "PINESCRIPT_WORKSPACE": "/Users/saurabharya/mcp-test/pinescript-mcp-server",
+        "PINESCRIPT_CONFIG": "/Users/saurabharya/mcp-test/pinescript-mcp-server/config.json"
+      }
+    }
+  }
+}

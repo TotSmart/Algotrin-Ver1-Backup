@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.834900Z",
+  "symbol": "NASDAQ:NFLX",
+  "timeframe": "1D",
+  "close": 1203.9097900390625,
+  "atr_bb_upper": 1246.7074737035332,
+  "atr_bb_lower": 1211.1529281498233,
+  "atr_bb_basis": 1228.9302009266783,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "NFLX",
+    "exchange": "NASDAQ",
+    "name": "Netflix Inc"
+  }
+}

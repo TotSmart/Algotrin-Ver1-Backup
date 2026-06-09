@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.003956Z",
+  "symbol": "NASDAQ:ADBE",
+  "timeframe": "1D",
+  "close": 358.5043029785156,
+  "atr_bb_upper": 379.6502123007172,
+  "atr_bb_lower": 369.254733070382,
+  "atr_bb_basis": 374.4524726855496,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "ADBE",
+    "exchange": "NASDAQ",
+    "name": "Adobe Inc"
+  }
+}

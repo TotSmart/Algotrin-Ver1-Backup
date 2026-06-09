@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.406569Z",
+  "symbol": "NASDAQ:META",
+  "timeframe": "1D",
+  "close": 754.5399780273438,
+  "atr_bb_upper": 726.767587478885,
+  "atr_bb_lower": 704.7190334659939,
+  "atr_bb_basis": 715.7433104724395,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "META",
+    "exchange": "NASDAQ",
+    "name": "Meta Platforms Inc"
+  }
+}

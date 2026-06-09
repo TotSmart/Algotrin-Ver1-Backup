@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.800104Z",
+  "symbol": "NASDAQ:TXN",
+  "timeframe": "1D",
+  "close": 196.22000122070312,
+  "atr_bb_upper": 202.80166722014678,
+  "atr_bb_lower": 197.11416357624944,
+  "atr_bb_basis": 199.9579153981981,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "TXN",
+    "exchange": "NASDAQ",
+    "name": "Texas Instruments"
+  }
+}

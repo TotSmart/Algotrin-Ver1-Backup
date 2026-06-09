@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.300572Z",
+  "symbol": "NASDAQ:AMD",
+  "timeframe": "1D",
+  "close": 168.53500366210938,
+  "atr_bb_upper": 152.19864325968544,
+  "atr_bb_lower": 144.32297725590794,
+  "atr_bb_basis": 148.2608102577967,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "AMD",
+    "exchange": "NASDAQ",
+    "name": "Advanced Micro Devices"
+  }
+}

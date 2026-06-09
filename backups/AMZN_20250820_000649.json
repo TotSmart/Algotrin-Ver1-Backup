@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.765759Z",
+  "symbol": "NASDAQ:AMZN",
+  "timeframe": "1D",
+  "close": 228.85989379882812,
+  "atr_bb_upper": 223.79197495389647,
+  "atr_bb_lower": 218.0095262223737,
+  "atr_bb_basis": 220.90075058813508,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "AMZN",
+    "exchange": "NASDAQ",
+    "name": "Amazon.com Inc"
+  }
+}

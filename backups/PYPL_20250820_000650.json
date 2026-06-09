@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.072219Z",
+  "symbol": "NASDAQ:PYPL",
+  "timeframe": "1D",
+  "close": 69.43000030517578,
+  "atr_bb_upper": 74.07281555524875,
+  "atr_bb_lower": 71.86675925240456,
+  "atr_bb_basis": 72.96978740382666,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "PYPL",
+    "exchange": "NASDAQ",
+    "name": "PayPal Holdings Inc"
+  }
+}

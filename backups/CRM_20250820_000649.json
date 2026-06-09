@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.905183Z",
+  "symbol": "NYSE:CRM",
+  "timeframe": "1D",
+  "close": 244.44000244140625,
+  "atr_bb_upper": 267.46864274684657,
+  "atr_bb_lower": 259.0616100091949,
+  "atr_bb_basis": 263.26512637802074,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "CRM",
+    "exchange": "NYSE",
+    "name": "Salesforce Inc"
+  }
+}

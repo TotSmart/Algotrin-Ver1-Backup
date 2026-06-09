@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:50.910794Z",
+  "symbol": "NASDAQ:CSCO",
+  "timeframe": "1D",
+  "close": 67.08499908447266,
+  "atr_bb_upper": 68.38033144033793,
+  "atr_bb_lower": 66.49763105892097,
+  "atr_bb_basis": 67.43898124962945,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "CSCO",
+    "exchange": "NASDAQ",
+    "name": "Cisco Systems Inc"
+  }
+}

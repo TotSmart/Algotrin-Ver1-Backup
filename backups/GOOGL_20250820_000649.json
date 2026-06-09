@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-08-19T16:06:49.569868Z",
+  "symbol": "NASDAQ:GOOGL",
+  "timeframe": "1D",
+  "close": 200.41079711914062,
+  "atr_bb_upper": 184.66899540985193,
+  "atr_bb_lower": 180.07995242103036,
+  "atr_bb_basis": 182.37447391544114,
+  "data_timestamp": "2025-08-19T00:00:00-04:00",
+  "parameters": {
+    "bblenght": 55,
+    "bbstdev": 0.3,
+    "yy": true,
+    "lena": 20,
+    "mult": 0.6,
+    "bas": true,
+    "gamma": 0.87
+  },
+  "symbol_info": {
+    "symbol": "GOOGL",
+    "exchange": "NASDAQ",
+    "name": "Alphabet Inc"
+  }
+}
